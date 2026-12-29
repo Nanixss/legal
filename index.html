@@ -48,6 +48,10 @@ p, li { margin: 0 0 10px; }
 ul { padding-left: 1.2em; margin: 0 0 10px; }
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; margin-top: 16px; }
 .card p { margin: 0 0 4px; }
+/* Lien de résiliation en ligne, visible sans chercher */
+.cancel { margin: 16px 0 0; }
+.cancel a { display: inline-block; font-family: var(--font-display); font-weight: 600; font-size: 15px; color: var(--fg); text-decoration: none; padding: 11px 18px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); }
+.cancel a:hover, .cancel a:focus-visible { border-color: var(--accent); color: var(--accent); outline: none; }
 .todo { background: var(--accent-soft); color: var(--fg); padding: 1px 6px; border-radius: 4px; font-weight: 600; }
 .tablewrap { overflow-x: auto; margin: 6px 0 12px; }
 table { border-collapse: collapse; width: 100%; font-size: 15px; }
@@ -64,7 +68,7 @@ footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line);
   <header>
     <span class="brand">Nanixss Hub</span>
     <h1>Conditions générales de vente et politique de confidentialité</h1>
-    <p class="updated">Dernière mise à jour : 29 décembre 2026 (adresse, SIRET et RCS)</p>
+    <p class="updated">Dernière mise à jour : 29 décembre 2026 (coordonnées, RCS, hébergeur et résiliation en ligne)</p>
   </header>
 
   <nav aria-label="Sections">
@@ -81,9 +85,13 @@ footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line);
       <p>SIRET : 940 736 143 00022</p>
       <p>RCS Saint-Quentin 940 736 143</p>
       <p>Contact : nanixss.off@gmail.com</p>
+      <p>Téléphone : 07 67 11 48 15</p>
+      <p>Directeur de la publication : Lucas Petit</p>
       <p>TVA non applicable, art. 293 B du CGI</p>
       <p>Paiements traités par Stripe Payments Europe Ltd. Communauté hébergée sur Discord.</p>
+      <p>Hébergeur : GitHub, Inc. (GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis, +1 877 448 4820</p>
     </div>
+    <p class="cancel"><a href="https://billing.stripe.com/p/login/eVq14odiP95Sg5kdBV8g000" target="_blank" rel="noopener">Résilier votre contrat</a></p>
   </section>
 
   <section id="cgv">
